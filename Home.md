@@ -1,4 +1,4 @@
-I.****	PRESENTATION DE DOCKER********
+I****.PRESENTATION DE DOCKER****
 
 Docker est un projet Open-Source, distribué en tant que tel depuis mars 2013. A l'heure actuelle, Docker c'est plus de 13 500 forks et 1 700 contributeurs sur leur page Github. Autant dire qu'en quelques années, le projet a gagné en popularité jusqu'à même son intégration native sur certains systèmes, par exemple, les NAS de la marque Synology.
 Avant de parler de Docker, nous devons définir la notion de Conteneurs.
@@ -18,7 +18,7 @@ Docker_Client est une application en lignes de commande qui vont permettre une c
 Registry est un serveur permettant l'envoi, le stockage, et la récuperation de vos images Docker stockées dans un registre privé. Nous y trouvons aussi le Docker hub, qui met à disposition des images prêtes à l'emploi, qu'elles soient vierges ou pour une utilisation spécifique (une fresh install d'Ubuntu ou le même système avec un serveur Nginx préconfiguré) dans un registre public.
 
  
-**II.	LES AVANTAGES**
+II.**LES AVANTAGES**
 
 Nous avons plusieurs avantages à l’utilisation de Docker dans les domaines du Web mais aussi de l’IT. Les services IT proposent de plus en plus de services orientés web, les conteneurs pourraient être un élément clef pour accélérer leurs transitions vers le cloud.
 Contrairement à un serveur virtuel sous Linux, le conteneur n’a besoin que de quelques centaines Mo de disques. L’empreinte mémoire est aussi réduite, car nous n’avons que de la mémoire utilisée pour l’application (pas de couche OS). Il est ainsi plus rapide à démarrer mais aussi à déplacer d’une machine à une autre.

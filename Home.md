@@ -43,6 +43,6 @@ Même si Docker apporte beaucoup d’autonomie, les situations sont nombreuses d
 •	Enfin les équipes infrastructures internes d’une entreprise peuvent proposer ce type de service à leurs développeurs, mais rechercheront un accompagnement externe pour la phase de production
 
 
-CONCLUSION
+****CONCLUSION****
 
 Avec une prise en main rapide et une efficacité redoutable, nombreux sont ceux qui développent et testent à l’intérieur d’un conteneur Docker. Le développeur peut rapidement et facilement disposer des environnements de développement sans demander le déploiement de VM à son prestataire ou son équipe d’infrastructures. Il est plus autonome.
